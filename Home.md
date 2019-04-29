@@ -7,3 +7,5 @@
 
 [iOS 9/10 safeArea 适配](https://www.jianshu.com/p/a16435b1bcae)
 
+[iOS11适配-Safe Area](https://blog.csdn.net/gaoqinghuadage/article/details/79961750)
+
